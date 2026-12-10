@@ -55,5 +55,8 @@ changes are overwritten on the next sync.
 - [tea.ico](tea.ico)
 - [teams.ico](teams.ico)
 - [teamviewer.ico](teamviewer.ico)
+- [transcribe-192.png](transcribe-192.png)
+- [transcribe-favicon.ico](transcribe-favicon.ico)
+- [transcribe.ico](transcribe.ico)
 - [watchguard.ico](watchguard.ico)
 - [watchguard.png](watchguard.png)
